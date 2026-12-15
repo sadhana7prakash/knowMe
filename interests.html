@@ -1,0 +1,280 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Interests | Sadhana</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Image gallery layout */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        /* Display complete images without cropping */
+        .gallery-item {
+            width: 100%;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+            background-color: #f5f5f5;
+            padding: 8px;
+            box-sizing: border-box;
+            border-radius: 10px;
+        }
+
+        .gallery-item h3 {
+            margin-top: 15px;
+        }
+
+        .gallery-item p {
+            margin-top: 8px;
+        }
+
+        /* Singing image */
+        .singing-gallery {
+            grid-template-columns: minmax(250px, 450px);
+            justify-content: center;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .singing-gallery {
+                grid-template-columns: minmax(250px, 450px);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item img {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Sadhana Prakash<span></span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">My Works</a>
+        <a href="interests.html" class="active">Interests</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INTRODUCTION -->
+    <section class="page-heading">
+
+        <p class="eyebrow">THE LITTLE THINGS THAT MAKE ME, ME</p>
+
+        <h1>A World Outside the Ordinary.</h1>
+
+        <p>
+            Some things I create, some things I listen to,
+            some stories I get lost in, and a few lives
+            I try to make a little happier.
+        </p>
+
+    </section>
+
+
+    <!-- PENCIL ART -->
+    <section class="content-section">
+
+        <p class="eyebrow">01 — MY ARTISTIC SIDE</p>
+
+        <h2>Somewhere Between a Pencil and a Thought.</h2>
+
+        <p>
+            Give me a pencil, a blank sheet and a little time,
+            and I can lose track of the world around me.
+            Pencil sketching is where I feel most at home —
+            I enjoy bringing expressions, details and little
+            observations to life through simple strokes.
+        </p>
+
+        <p>
+            Colours and I are still getting acquainted;
+            for now, graphite remains my favourite language.
+        </p>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="images/art1.jpeg"
+                     alt="Pencil sketch artwork 1">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/art2.jpeg"
+                     alt="Pencil sketch artwork 2">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/art3.jpeg"
+                     alt="Pencil sketch artwork 3">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SINGING -->
+    <section class="content-section soft-background">
+
+        <p class="eyebrow">02 — MY MUSICAL EXPERIMENTS</p>
+
+        <h2>A path to another world!</h2>
+
+        <p>
+            I sing occasionally, confidently enough to enjoy
+            it myself, but perhaps not confidently enough
+            to audition just yet! I'm somewhere between an
+            okay singer and a work in progress, hoping every
+            little practice session sounds better than
+            the previous one.
+        </p>
+
+        <div class="gallery singing-gallery">
+
+            <div class="gallery-item">
+
+                <img src="images/singing.jpeg"
+                     alt="A glimpse of my musical side">
+
+                <h3>Finding My Tune</h3>
+
+                <p>
+                    Still practising, still singing,
+                    still enjoying every note.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MUSIC -->
+    <section class="content-section">
+
+        <p class="eyebrow">03 — MY CONSTANT COMPANION</p>
+
+        <h2>Some Feelings Are Better Heard.</h2>
+
+        <p>
+            I have a soft spot for music that says what ordinary
+            conversations sometimes cannot. Some songs feel like
+            memories I haven't lived yet; others give a melody to
+            thoughts I didn't know how to put into words.
+            For me, music isn't just something playing in the background.
+            Sometimes, it's the whole atmosphere.
+        </p>
+
+    </section>
+
+
+    <!-- ANIMAL WELFARE -->
+    <section class="content-section soft-background">
+
+        <p class="eyebrow">04 — A ROUTINE CLOSE TO MY HEART</p>
+
+        <h2>Little Paws, Fuller Tummies.</h2>
+
+        <p>
+            My street has more than eight familiar four-legged
+            faces, and feeding them has quietly become part of
+            my everyday life. I feed them during the day, while
+            my mom takes care of their evening meals.
+        </p>
+
+        <p>
+            It is a simple routine, but the wagging tails,
+            familiar faces and happy little meals make it
+            one of the most rewarding parts of my day.
+        </p>
+
+    </section>
+
+
+    <!-- MOVIES AND SERIES -->
+    <section class="content-section">
+
+        <p class="eyebrow">05 — MY SCREEN-TIME PERSONALITY</p>
+
+        <h2>Plot Twists, Period Pieces & Butterflies.</h2>
+
+        <p>
+            My watchlist is a curious combination. I enjoy
+            complicated mysteries, unsettling documentaries
+            and series that leave me questioning every scene.
+            Give me a story with enough twists, and I'll happily
+            spend hours trying to figure it out.
+        </p>
+
+        <p>
+            But my favourite genre? Rom-coms, without competition.
+            And period films have a special place in my heart —
+            the costumes, the settings, the old-world charm.
+            Apparently, I enjoy travelling through time without
+            actually leaving my couch.
+        </p>
+
+    </section>
+
+
+    <!-- CLOSING QUOTE -->
+    <section class="quote-section">
+
+        <h2>A little art, a little music, a little kindness.</h2>
+
+        <p>
+            Perhaps a life is made beautiful not only by the
+            big things we accomplish, but by the little things
+            we return to, simply because they make us feel alive.
+        </p>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>© 2026 Sadhana | A collection of things I hold close.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
