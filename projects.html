@@ -4,20 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Works | Sadhana</title>
+    <title>My Projects | Sadhana</title>
     <link rel="stylesheet" href="style.css">
 
     <style>
-        /* Display complete project images without cropping */
-        .project-card img {
+        /* Project image styling */
+        .project-image {
             width: 100%;
-            height: 280px;
+            height: 260px;
             object-fit: contain;
             object-position: center;
             display: block;
-            background-color: #f5f5f5;
             padding: 8px;
             box-sizing: border-box;
+            background-color: #101d32;
+            border-radius: 8px;
+        }
+
+        /* PyExpo image styling */
+        .expo-image-container {
+            width: 100%;
+            max-width: 300px;
+            margin: 18px 0 22px;
+        }
+
+        .expo-image-container img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+            padding: 6px;
+            box-sizing: border-box;
+            background-color: #101d32;
+            border: 1px solid #c5cedb;
+            border-radius: 8px;
+        }
+
+        .expo-caption {
+            color: #e5c987;
+            font-size: 13px;
+            margin-top: 8px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 600px) {
+            .expo-image-container {
+                max-width: 260px;
+            }
+
+            .expo-image-container img {
+                height: 160px;
+            }
+
+            .project-image {
+                height: 220px;
+            }
         }
     </style>
 </head>
@@ -36,212 +78,231 @@
     </nav>
 </header>
 
-<main>
+<!-- Opening -->
+<section class="page-heading">
 
-    <!-- PAGE INTRODUCTION -->
-    <section class="page-heading">
-        <p class="eyebrow">MY WORK & ACHIEVEMENTS</p>
-        <h1>Ideas Into Reality.</h1>
-        <p>
-            From concepts to working prototypes, each project
-            is an opportunity to explore what technology can do.
-        </p>
-    </section>
+    <p class="eyebrow">IDEAS INTO ACTION</p>
+    <h1>My Projects & Achievements.</h1>
 
-    <!-- PROJECTS SECTION -->
-    <section class="content-section">
+    <p>
+        Every project is an opportunity to learn, experiment
+        and create something meaningful. Here are a few things
+        I have explored, built and been part of.
+    </p>
 
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2>Projects & Experiments</h2>
+</section>
 
-        <div class="project-grid">
 
-            <!-- PROJECT 1: PAWSAFE -->
-            <div class="project-card">
+<!-- Projects -->
+<section class="content-section">
 
-                <img src="images/pawsafe.jpeg"
-                     alt="PAWSAFE project">
+    <p class="eyebrow">01 — WHAT I'VE BEEN BUILDING</p>
+    <h2>Ideas That Took Shape.</h2>
 
-                <div class="project-info">
+    <div class="card-grid">
 
-                    <span class="project-label">SOCIAL IMPACT</span>
+        <div class="info-card">
 
-                    <h3>PAWSAFE</h3>
+            <img class="project-image"
+                 src="images/pawsafe.jpeg"
+                 alt="PAWSAFE Project">
 
-                    <p>
-                        A mobile application designed to connect
-                        reports of injured stray animals with
-                        rescue volunteers and medical assistance.
-                    </p>
+            <p class="eyebrow">SOCIAL IMPACT</p>
 
-                    <p class="technology">
-                        Flutter | Firebase | Dart
-                    </p>
+            <h3>PAWSAFE</h3>
 
-                </div>
-            </div>
+            <p>
+                A mobile application designed to connect reports
+                of injured stray animals with rescue volunteers
+                and medical assistance.
+            </p>
 
-            <!-- PROJECT 2: FACTORYFLOW -->
-            <div class="project-card">
-
-                <img src="images/factoryflow.png"
-                     alt="FactoryFlow project">
-
-                <div class="project-info">
-
-                    <span class="project-label">SOFTWARE DEVELOPMENT</span>
-
-                    <h3>FactoryFlow</h3>
-
-                    <p>
-                        A manufacturing management prototype
-                        covering production, inventory, orders,
-                        payments and invoices.
-                    </p>
-
-                    <p class="technology">
-                        Python | Flask | SQLite | HTML
-                    </p>
-
-                </div>
-            </div>
-
-            <!-- PROJECT 3: ROADSHIELD -->
-            <div class="project-card">
-
-                <img src="images/roadshield.jpeg"
-                     alt="Roadshield for Animals project">
-
-                <div class="project-info">
-
-                    <span class="project-label">HARDWARE INNOVATION</span>
-
-                    <h3>Roadshield for Animals</h3>
-
-                    <p>
-                        An Arduino-based warning system concept
-                        designed to improve road safety for
-                        animals crossing roads.
-                    </p>
-
-                    <p class="technology">
-                        Arduino | Electronics
-                    </p>
-
-                </div>
-            </div>
-
-            <!-- PROJECT 4: SMART WASTE SEGREGATION -->
-            <div class="project-card">
-
-                <img src="images/waste-segregation.jpeg"
-                     alt="Smart Waste Segregation System">
-
-                <div class="project-info">
-
-                    <span class="project-label">IOT & MACHINE LEARNING</span>
-
-                    <h3>Smart Waste Segregation System</h3>
-
-                    <p>
-                        A working prototype integrating IoT and
-                        Machine Learning for intelligent waste
-                        identification and segregation.
-                    </p>
-
-                    <p class="technology">
-                        IoT | Machine Learning
-                    </p>
-
-                    <span class="project-status">
-                        Working Prototype Completed
-                    </span>
-
-                </div>
-            </div>
+            <p><strong>Technologies:</strong> Flutter | Firebase | Dart</p>
+            <p><strong>Status:</strong> Ongoing Project</p>
 
         </div>
 
-    </section>
 
-    <!-- ACHIEVEMENTS SECTION -->
-    <section class="content-section soft-background">
+        <div class="info-card">
 
-        <p class="eyebrow">MILESTONES ALONG THE WAY</p>
-        <h2>Achievements & Recognition</h2>
+            <img class="project-image"
+                 src="images/factoryflow.png"
+                 alt="FactoryFlow Project">
 
-        <div class="timeline">
+            <p class="eyebrow">SOFTWARE DEVELOPMENT</p>
 
-            <div class="timeline-item">
-                <span>Hackathon</span>
-                <h3>Top 25 Team Achievement</h3>
-                <p>
-                    Ranked among the Top 25 teams out of
-                    more than 75 participating teams,
-                    along with a cash prize.
-                </p>
-            </div>
+            <h3>FactoryFlow</h3>
 
-            <div class="timeline-item">
-                <span>Certification</span>
-                <h3>NPTEL – Distributed Systems</h3>
-                <p>
-                    Successfully completed the NPTEL
-                    Distributed Systems course and received
-                    a certificate.
-                </p>
-            </div>
+            <p>
+                A manufacturing management prototype covering
+                production, inventory, orders, payments,
+                invoices and audit records.
+            </p>
 
-            <div class="timeline-item">
-                <span>2025</span>
-                <h3>PyExpo 2025</h3>
-                <p>
-                    Participated in PyExpo, including an
-                    internal hackathon and technical events.
-                </p>
-            </div>
-
-            <div class="timeline-item">
-                <span>Online Learning</span>
-                <h3>Coursera</h3>
-                <p>
-                    Explored online courses and learning
-                    activities to expand my technical knowledge.
-                </p>
-            </div>
+            <p><strong>Technologies:</strong> Python | Flask | SQLite | HTML</p>
 
         </div>
 
-    </section>
 
-    <!-- TECHNICAL SKILLS -->
-    <section class="content-section">
+        <div class="info-card">
 
-        <p class="eyebrow">TOOLS & TECHNOLOGIES</p>
-        <h2>My Technical Toolkit</h2>
+            <img class="project-image"
+                 src="images/roadshield.jpeg"
+                 alt="Roadshield for Animals">
 
-        <div class="skills-container">
+            <p class="eyebrow">HARDWARE INNOVATION</p>
 
-            <span>Python</span>
-            <span>Java</span>
-            <span>C Programming</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>SQL</span>
-            <span>Flutter</span>
-            <span>Firebase</span>
-            <span>GitHub</span>
-            <span>Machine Learning</span>
-            <span>IoT</span>
-            <span>Arduino</span>
+            <h3>Roadshield for Animals</h3>
+
+            <p>
+                An Arduino-based road-crossing warning concept
+                intended to improve safety for animals
+                crossing roads.
+            </p>
+
+            <p><strong>Technologies:</strong> Arduino | Electronics</p>
 
         </div>
 
-    </section>
 
-</main>
+        <div class="info-card">
 
-<!-- FOOTER -->
+            <img class="project-image"
+                 src="images/waste-segregation.jpeg"
+                 alt="Smart Waste Segregation System">
+
+            <p class="eyebrow">IOT & MACHINE LEARNING</p>
+
+            <h3>Smart Waste Segregation System</h3>
+
+            <p>
+                A working prototype combining IoT and Machine
+                Learning for smart waste segregation.
+            </p>
+
+            <p><strong>Status:</strong> Working Prototype Completed</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Achievements -->
+<section class="content-section soft-background">
+
+    <p class="eyebrow">02 — MILESTONES ALONG THE WAY</p>
+    <h2>Achievements & Recognition.</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <span>College Hackathon</span>
+
+            <h3>Top 25 Among 75+ Teams</h3>
+
+            <p>
+                Secured a place among the Top 25 teams out of
+                more than 75 participating teams, along with
+                a cash prize.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <span>Certification</span>
+
+            <h3>NPTEL — Distributed Systems</h3>
+
+            <p>
+                Successfully completed the NPTEL Distributed
+                Systems course and received a certificate.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <span>Technical Participation</span>
+
+            <h3>PyExpo 2025</h3>
+
+            <div class="expo-image-container">
+
+                <img src="images/expo.jpeg"
+                     alt="Sadhana at PyExpo 2025">
+
+                <p class="expo-caption">
+                    A moment from PyExpo 2025
+                </p>
+
+            </div>
+
+            <p>
+                Participated in PyExpo 2025, including its
+                internal hackathon and technical events.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <span>Online Learning</span>
+
+            <h3>Coursera</h3>
+
+            <p>
+                Explored online learning opportunities and
+                completed various course-related learning
+                activities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Skills -->
+<section class="content-section">
+
+    <p class="eyebrow">03 — TOOLS & TECHNOLOGIES</p>
+    <h2>My Technical Skills.</h2>
+
+    <div class="card-grid">
+
+        <div class="info-card">
+            <h3>Programming Languages</h3>
+            <p>Python, Java, C Programming</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, SQL</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Application Development</h3>
+            <p>Flutter, Firebase</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Other Technologies</h3>
+            <p>Machine Learning, IoT, Arduino, GitHub</p>
+        </div>
+
+    </div>
+
+</section>
+
+
 <footer>
     <p>© 2026 Sadhana | Learning through building.</p>
 </footer>
